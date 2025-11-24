@@ -1,11 +1,6 @@
 #  xueden-cloud-edu 学灯网在线教育平台
 
 <p align=center>
-  <a href="http://www.xueden.cn">
-    <img src="https://gitee.com/77jubao2015/moyu-cloud/blob/dev1.0/images/logo.7e4f5e27.png" alt="学灯网" style="width:200px;height:200px">
-  </a>
-</p>
-<p align=center>
    学灯网，一个基于微服务架构的前后端分离一站式在线教育平台
 </p>
 <p align="center">
@@ -39,11 +34,6 @@ xueden-cloud-edu（学灯网）是基于springcloud alibaba+vue3.X整合开发�
 
 * 前端后台管理项目地址github:( [xueden-cloud-edu-vue3-admin](https://github.com/seasonl2014/xueden-cloud-edu-vue3-admin))
 * 前端讲师平台项目地址gitee:([xueden-cloud-edu-vue-teacher](https://gitee.com/77jubao2015/xueden-cloud-edu-vue-teacher))
-
-# 技术文档
-- 讨论加群：qq群①：601212472   
-- 演示地址：[http://www.xueden.cn/](http://www.xueden.cn/ "http://www.xueden.cn/")
-
 
 
 
@@ -140,87 +130,6 @@ cn.moyu
     ○ 广告展示：免费的课程将会自动出现广告，购买后广告自动关闭
 
 ```
-
-# 更新日志
-## 2021-10-30
-
-* 整合geetest滑动验证码，防止注册短信验证码恶意盗刷
-
-  
-
-## 2021-5-21
-
-* 修改若干Bug
-
-  
-
-## 2021-4-21
-
-* 整合微信支付和支付宝支付
-
-
-
-## 2021-3-21 
-
-* 新增讲师平台功能
-
-  
-
-## 2021-2-21 
-
-xueden-cloud-edu版本发布
-
-# 版权声明
-
-xueden-cloud-edu使用 Apache-2.0 License 协议.
-
-商业使用请联系作者授权QQ：11184629 ，授权费用：1999元，授权后可以二次开发、销售，无需再交钱，也可以闭源。
-
-# 演示地址
-
-后台演示地址：http://cms.xueden.cn/  测试账号： test02  测试密码：123456（暂时无法使用）
-
-
-
-前台演示地址：http://www.xueden.cn/  测试请自行注册账号即可
-
-
-
-讲师平台演示地址： http://teacher.xueden.cn/  测试请自行注册账号即可（暂时无法使用）
-
-
-
-## 赞赏
-
-**服务器**和**域名**等服务的购买和续费都会**产生一定的费用**，为了**维持项目的正常运作**，如果觉得本项目**对您有帮助**的话，欢迎朋友能够**给予一些支持**，将用于**提升服务器配置**，感谢小伙伴们的支持（ **ps**: 小伙伴赞赏的时候可以备注一下下~）
-
-|                      微信                      |                支付宝                |
-| :--------------------------------------------: | :----------------------------------: |
-| ![微信打赏](images/wx.jpg) | ![支付宝打赏](images/zfb.jpg) |
-
-
-
-# 项目截图
-
-
-
-![v1](images/v1.jpg)
-
-
-
-![v2](images/v2-1635593960636.jpg)
-
-
-
-![v3](images/v3-1635593969463.jpg)
-
-
-
-
-
-
-
-
 
 
 
